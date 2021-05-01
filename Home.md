@@ -1,0 +1,3 @@
+Welcome to the LIDAR wiki!
+
+Let's put some thought into how we want to organize this...
